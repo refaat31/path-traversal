@@ -1,0 +1,16 @@
+{
+    "name": "path-traversal-challenge",
+    "version": "1.0.0",
+    "description": "Security challenge for teaching path traversal vulnerabilities",
+    "main": "app.js",
+    "scripts": {
+      "start": "node app.js",
+      "dev": "node app.js"
+    },
+    "dependencies": {
+      "express": "^4.18.2"
+    },
+    "engines": {
+      "node": ">=14.0.0"
+    }
+  }
